@@ -1,63 +1,134 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Biblioteca Bioenergética</title>
+
 <style>
-body{font-family:Arial,sans-serif;margin:0;background:#f1f5f2;color:#24352b}
-header{background:#176b4b;color:white;padding:28px 18px;text-align:center}
-header h1{margin:0;font-size:27px}
-main{padding:18px;max-width:750px;margin:auto}
-input{width:100%;padding:14px;box-sizing:border-box;border:1px solid #bbb;border-radius:9px;font-size:16px}
-h2{color:#176b4b}
-.card{background:white;padding:18px;margin:14px 0;border-radius:12px;box-shadow:0 2px 8px #0001}
-.card h3{margin-top:0}
-a{color:#176b4b}
-footer{text-align:center;padding:25px;color:#667}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f2f7f4;
+}
+
+header {
+    background: #176b4b;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 27px;
+}
+
+main {
+    padding: 18px;
+    max-width: 750px;
+    margin: auto;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #176b4b;
+}
+
+.tarjeta {
+    background: white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px #ddd;
+}
+
+.tarjeta h3 {
+    margin-top: 0;
+    color: #176b4b;
+}
+
+a {
+    color: #176b4b;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #555;
+}
 </style>
 </head>
+
 <body>
+
 <header>
-<h1>🌿 Biblioteca Bioenergética</h1>
+<h1>Biblioteca Bioenergética</h1>
 <p>Un espacio público para aprender e investigar</p>
 </header>
+
 <main>
 <h2>Bienvenidos</h2>
-<p>Encuentra material educativo sobre biomagnetismo, bioenergética y terapias complementarias.</p>
-<input id="buscar" placeholder="🔎 Buscar en la biblioteca..." oninput="filtrar()">
+
+<p>Encuentra material educativo sobre biomagnetismo, medicina bioenergética y terapias complementarias.</p>
+
+<input id="buscar" type="text"
+placeholder="Buscar libros y contenidos..."
+onkeyup="filtrar()">
+
 <section id="libros">
-<div class="card">
+
+<div class="tarjeta">
 <h3>Biomagnetismo</h3>
-<p>Introducción al par biomagnético, sus conceptos e historia.</p>
+<p>Introducción al par biomagnético, sus conceptos y fundamentos.</p>
 </div>
-<div class="card">
+
+<div class="tarjeta">
 <h3>Medicina bioenergética</h3>
 <p>Conceptos, fundamentos y material de estudio.</p>
 </div>
-<div class="card">
+
+<div class="tarjeta">
 <h3>Terapias complementarias</h3>
 <p>Información educativa sobre distintas prácticas complementarias.</p>
 </div>
-<div class="card">
+
+<div class="tarjeta">
 <h3>Investigaciones</h3>
-<p>Espacio para reunir artículos científicos y publicaciones.</p>
+<p>Espacio para reunir artículos científicos y estudios.</p>
 </div>
-<div class="card">
+
+<div class="tarjeta">
 <h3>Material educativo</h3>
 <p>Libros, documentos y recursos de aprendizaje.</p>
 </div>
+
 </section>
 </main>
-<footer>Biblioteca Bioenergética · Proyecto educativo público</footer>
+
+<footer>
+Biblioteca Bioenergética © 2026
+</footer>
+
 <script>
-function filtrar(){
-let q=document.getElementById('buscar').value.toLowerCase();
-document.querySelectorAll('.card').forEach(c=>{
-c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none';
-});
+function filtrar() {
+    let q = document.getElementById('buscar').value.toLowerCase();
+
+    document.querySelectorAll('.tarjeta').forEach(function(c) {
+        c.style.display = c.innerText.toLowerCase().includes(q)
+            ? 'block'
+            : 'none';
+    });
 }
 </script>
+
 </body>
 </html>
