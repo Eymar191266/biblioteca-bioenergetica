@@ -1,134 +1,150 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Biblioteca Bioenergética</title>
-
-<style>
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    background: #f2f7f4;
-}
-
-header {
-    background: #176b4b;
-    color: white;
-    padding: 25px;
-    text-align: center;
-}
-
-header h1 {
-    margin: 0;
-    font-size: 27px;
-}
-
-main {
-    padding: 18px;
-    max-width: 750px;
-    margin: auto;
-}
-
-input {
-    width: 100%;
-    padding: 14px;
-    box-sizing: border-box;
-    margin-bottom: 20px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-}
-
-h2 {
-    color: #176b4b;
-}
-
-.tarjeta {
-    background: white;
-    padding: 18px;
-    margin-bottom: 15px;
-    border-radius: 10px;
-    box-shadow: 0 2px 6px #ddd;
-}
-
-.tarjeta h3 {
-    margin-top: 0;
-    color: #176b4b;
-}
-
-a {
-    color: #176b4b;
-}
-
-footer {
-    text-align: center;
-    padding: 20px;
-    color: #555;
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153f35">
+  <meta name="description" content="Catálogo educativo de la Biblioteca Bioenergética: colecciones de biomagnetismo, anatomía, microbiología y terapias complementarias.">
+  <meta name="color-scheme" content="light">
+  <title>Biblioteca Bioenergética | Recursos educativos</title>
+  <link rel="canonical" href="https://eymar191266.github.io/biblioteca-bioenergetica/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
 </head>
-
 <body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Biblioteca Bioenergética, inicio">
+        <img src="./assets/brand.svg" width="48" height="48" alt="">
+        <span class="brand-name">Biblioteca <strong>Bioenergética</strong></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#biblioteca">Colecciones</a>
+        <a href="#acerca">Acerca del proyecto</a>
+      </nav>
+    </div>
+  </header>
 
-<header>
-<h1>Biblioteca Bioenergética</h1>
-<p>Un espacio público para aprender e investigar</p>
-</header>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">BIBLIOTECA DIGITAL · ACCESO EDUCATIVO</p>
+        <h1 id="hero-title">Conocimiento para explorar con <span>criterio.</span></h1>
+        <p class="hero-description">Un espacio para organizar recursos educativos sobre salud, bioenergética y disciplinas relacionadas. Consulta las colecciones y busca en el catálogo disponible.</p>
+        <a class="button button-light" href="#biblioteca">Explorar colecciones <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-ring art-ring-one"></div>
+        <div class="art-ring art-ring-two"></div>
+        <img src="./assets/brand.svg" width="176" height="176" alt="">
+        <span class="art-caption">APRENDER · CONSULTAR · CONTRASTAR</span>
+      </div>
+    </section>
 
-<main>
-<h2>Bienvenidos</h2>
+    <section class="library-section" id="biblioteca" aria-labelledby="library-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow eyebrow-dark">CATÁLOGO TEMÁTICO</p>
+          <h2 id="library-title">Explora la biblioteca</h2>
+          <p class="section-intro">Diez colecciones para organizar la consulta. Las tarjetas representan categorías, no títulos de libros.</p>
+        </div>
+        <span class="collection-count"><strong>10</strong> colecciones</span>
+      </div>
 
-<p>Encuentra material educativo sobre biomagnetismo, medicina bioenergética y terapias complementarias.</p>
+      <form class="search-form" role="search" action="#biblioteca" onsubmit="return false">
+        <label class="visually-hidden" for="search-input">Buscar por título, autor, categoría o tema</label>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="search-input" type="search" autocomplete="off" placeholder="Buscar por título, autor, categoría o tema…">
+        <button id="clear-search" class="clear-button" type="button" hidden>Limpiar</button>
+      </form>
+      <p class="search-hint">El buscador filtra al instante. Los documentos individuales se añadirán cuando exista una referencia verificable y permiso para compartirlos.</p>
+      <p id="search-status" class="search-status" role="status" aria-live="polite">10 colecciones disponibles</p>
 
-<input id="buscar" type="text"
-placeholder="Buscar libros y contenidos..."
-onkeyup="filtrar()">
+      <div class="category-grid" id="category-grid">
+        <article class="category-card" data-title="Biomagnetismo" data-author="" data-category="Biomagnetismo" data-search="par biomagnético conceptos revisión">
+          <span class="card-number">01</span><span class="card-icon" aria-hidden="true">◉</span>
+          <h3>Biomagnetismo</h3>
+          <p>Material educativo y referencias verificables sobre los conceptos asociados a esta práctica.</p>
+          <button class="category-link" type="button" data-filter="Biomagnetismo">Ver colección <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="category-card" data-title="Par biomagnético" data-author="" data-category="Par biomagnético" data-search="biomagnetismo pares conceptos revisión">
+          <span class="card-number">02</span><span class="card-icon" aria-hidden="true">↔</span>
+          <h3>Par biomagnético</h3>
+          <p>Espacio para referencias y materiales de consulta sobre el tema, con sus fuentes identificadas.</p>
+          <button class="category-link" type="button" data-filter="Par biomagnético">Ver colección <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="category-card" data-title="Medicina bioenergética" data-author="" data-category="Medicina bioenergética" data-search="salud enfoques bioenergética">
+          <span class="card-number">03</span><span class="card-icon" aria-hidden="true">✳</span>
+          <h3>Medicina bioenergética</h3>
+          <p>Recursos de consulta organizados con atención a la calidad y el alcance de la evidencia.</p>
+          <button class="category-link" type="button" data-filter="Medicina bioenergética">Ver colección <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="category-card" data-title="Bioenergética" data-author="" data-category="Bioenergética" data-search="bioenergía conceptos estudio">
+          <span class="card-number">04</span><span class="card-icon" aria-hidden="true">⌁</span>
+          <h3>Bioenergética</h3>
+          <p>Una colección temática para reunir materiales educativos y bibliografía de consulta.</p>
+          <button class="category-link" type="button" data-filter="Bioenergética">Ver colección <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="category-card" data-title="Terapias complementarias" data-author="" data-category="Terapias complementarias" data-search="bienestar prácticas complementarias">
+          <span class="card-number">05</span><span class="card-icon" aria-hidden="true">✿</span>
+          <h3>Terapias complementarias</h3>
+          <p>Información educativa para conocer prácticas y consultar fuentes independientes.</p>
+          <button class="category-link" type="button" data-filter="Terapias complementarias">Ver colección <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="category-card" data-title="Investigaciones científicas" data-author="" data-category="Investigaciones científicas" data-search="estudios investigación evidencia ciencia">
+          <span class="card-number">06</span><span class="card-icon" aria-hidden="true">⌕</span>
+          <h3>Investigaciones científicas</h3>
+          <p>Referencias de investigación para distinguir preguntas, métodos y resultados publicados.</p>
+          <button class="category-link" type="button" data-filter="Investigaciones científicas">Ver colección <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="category-card" data-title="Anatomía y fisiología" data-author="" data-category="Anatomía y fisiología" data-search="cuerpo humano sistemas funcionamiento">
+          <span class="card-number">07</span><span class="card-icon" aria-hidden="true">⌘</span>
+          <h3>Anatomía y fisiología</h3>
+          <p>Sección para materiales de referencia sobre la estructura y el funcionamiento del cuerpo.</p>
+          <button class="category-link" type="button" data-filter="Anatomía y fisiología">Ver colección <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="category-card" data-title="Microbiología" data-author="" data-category="Microbiología" data-search="microorganismos bacterias virus ciencia">
+          <span class="card-number">08</span><span class="card-icon" aria-hidden="true">⠿</span>
+          <h3>Microbiología</h3>
+          <p>Material educativo y bibliografía de consulta sobre microorganismos.</p>
+          <button class="category-link" type="button" data-filter="Microbiología">Ver colección <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="category-card" data-title="Material educativo" data-author="" data-category="Material educativo" data-search="aprendizaje guías recursos didácticos">
+          <span class="card-number">09</span><span class="card-icon" aria-hidden="true">▤</span>
+          <h3>Material educativo</h3>
+          <p>Guías y recursos didácticos cuya procedencia y condiciones de uso estén claras.</p>
+          <button class="category-link" type="button" data-filter="Material educativo">Ver colección <span aria-hidden="true">→</span></button>
+        </article>
+        <article class="category-card" data-title="Libros y documentos de consulta" data-author="" data-category="Libros y documentos de consulta" data-search="libros documentos consulta bibliografía">
+          <span class="card-number">10</span><span class="card-icon" aria-hidden="true">▧</span>
+          <h3>Libros y documentos de consulta</h3>
+          <p>Catálogo para obras autorizadas, publicaciones abiertas y documentos de consulta.</p>
+          <button class="category-link" type="button" data-filter="Libros y documentos de consulta">Ver colección <span aria-hidden="true">→</span></button>
+        </article>
+      </div>
+      <p id="no-results" class="empty-state" hidden>No hay colecciones que coincidan. Prueba con otro título, autor, categoría o tema.</p>
 
-<section id="libros">
+      <aside class="catalog-note" aria-labelledby="catalog-note-title">
+        <span class="note-mark" aria-hidden="true">i</span>
+        <div><h3 id="catalog-note-title">Estado del catálogo documental</h3><p>El repositorio recibido no contiene libros ni documentos individuales. Por eso esta versión muestra las categorías solicitadas sin inventar títulos, autores o enlaces. Los materiales se publicarán cuando su fuente y autorización de uso puedan comprobarse.</p></div>
+      </aside>
+    </section>
 
-<div class="tarjeta">
-<h3>Biomagnetismo</h3>
-<p>Introducción al par biomagnético, sus conceptos y fundamentos.</p>
-</div>
+    <section class="about-section" id="acerca" aria-labelledby="about-title">
+      <div><p class="eyebrow eyebrow-dark">USO RESPONSABLE</p><h2 id="about-title">Un recurso educativo, no una consulta médica</h2></div>
+      <div class="about-copy">
+        <p>Este sitio organiza recursos con fines educativos e informativos. La inclusión de una práctica o tema no implica que su eficacia esté demostrada.</p>
+        <p>Las terapias complementarias no sustituyen la atención médica basada en evidencia, el diagnóstico profesional ni los tratamientos indicados. Ante una inquietud de salud, consulta a un profesional cualificado.</p>
+      </div>
+    </section>
+    <p id="connection-status" class="connection-status" role="status" aria-live="polite" hidden></p>
+  </main>
 
-<div class="tarjeta">
-<h3>Medicina bioenergética</h3>
-<p>Conceptos, fundamentos y material de estudio.</p>
-</div>
-
-<div class="tarjeta">
-<h3>Terapias complementarias</h3>
-<p>Información educativa sobre distintas prácticas complementarias.</p>
-</div>
-
-<div class="tarjeta">
-<h3>Investigaciones</h3>
-<p>Espacio para reunir artículos científicos y estudios.</p>
-</div>
-
-<div class="tarjeta">
-<h3>Material educativo</h3>
-<p>Libros, documentos y recursos de aprendizaje.</p>
-</div>
-
-</section>
-</main>
-
-<footer>
-Biblioteca Bioenergética © 2026
-</footer>
-
-<script>
-function filtrar() {
-    let q = document.getElementById('buscar').value.toLowerCase();
-
-    document.querySelectorAll('.tarjeta').forEach(function(c) {
-        c.style.display = c.innerText.toLowerCase().includes(q)
-            ? 'block'
-            : 'none';
-    });
-}
-</script>
-
+  <footer class="site-footer">
+    <div class="footer-inner"><a class="footer-brand" href="#inicio">Biblioteca Bioenergética</a><p>Proyecto educativo independiente · <span id="current-year">2026</span></p><a href="#acerca">Aviso educativo</a></div>
+  </footer>
 </body>
 </html>

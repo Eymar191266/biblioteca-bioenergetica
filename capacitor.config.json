@@ -1,0 +1,14 @@
+{
+  "appId": "com.eymar191266.bibliotecabioenergetica",
+  "appName": "BIBLIOTECA BIOENERGÉTICA",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "launchAutoHide": true,
+      "backgroundColor": "#153f35",
+      "showSpinner": false
+    }
+  }
+}
